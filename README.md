@@ -1,6 +1,6 @@
 # Phishing Website Detection Using Machine Learning
 
-*A Comparative Study of Supervised Learning Models for URL-Based Phishing Classification*
+*A Comparative Study of Supervised Learning Models for URL Based Phishing Classification*
 
 **Author:** Sorav Kumar Jha
 **Type:** Independent research project, June 2026
